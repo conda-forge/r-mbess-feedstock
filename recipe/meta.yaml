@@ -3,7 +3,7 @@
 
 package:
   name: r-mbess
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cd88f484c027586f6bc61570585cf5d2df7263fac22dc42049dff40e11f214a1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
